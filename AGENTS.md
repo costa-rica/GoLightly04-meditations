@@ -1,5 +1,10 @@
 # AGENTS.md
 
+## Project Reference
+
+- Read `README.md` before creating or modifying meditation files.
+- Use `README.md` as the source of truth for folder meanings, meditation file sections, and optional platform-specific sections such as `## Image Direction`.
+
 ## Creating Markdown Files in docs/
 
 This also applies to non-meditaiton instructions, reports, assessments or any markdown intended to support the project.
