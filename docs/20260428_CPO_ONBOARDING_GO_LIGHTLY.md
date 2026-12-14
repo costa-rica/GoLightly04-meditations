@@ -1,8 +1,8 @@
 ---
 created_at: 2026-04-28
-updated_at: 2026-06-16
-created_by:
-modified_by: codex (gpt-5)
+updated_at: 2026-12-14
+created_by: unknown (unknown)
+modified_by: codex (gpt-6)
 ---
 
 # CPO Onboarding — Go Lightly
